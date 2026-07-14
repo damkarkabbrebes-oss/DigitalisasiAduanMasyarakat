@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>si umar</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SI UMAR 2.0 - Aduan Damkar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #ff0000, #0044ff);
+            --bg-color: #f3f4f6;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: var(--primary-gradient);
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            width: 100%;
+            max-width: 550px;
+            overflow: hidden;
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #cc0000, #002699);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+        }
+
+        .header i {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            font-weight: 800;
+        }
+
+        .header p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        form {
+            padding: 30px 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-color);
+            font-size: 0.9rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #888;
+            transition: color 0.3s;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px 12px 45px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+            background-color: #fafafa;
+        }
+
+        .form-control:focus {
+            border-color: #0044ff;
+            background-color: #fff;
+            box-shadow: 0 0 8px rgba(0, 68, 255, 0.15);
+        }
+
+        .form-control:focus + i {
+            color: #0044ff;
+        }
+
+        textarea.form-control {
+            resize: none;
+            height: 100px;
+        }
+
+        /* GPS Button and Area */
+        .gps-container {
+            background: #f0f4ff;
+            border: 1px dashed #0044ff;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .btn-gps {
+            background: linear-gradient(135deg, #0044ff, #002288);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-gps:active {
+            transform: scale(0.95);
+        }
+
+        .gps-status {
+            margin-top: 10px;
+            font-size: 0.85rem;
+            color: #555;
+            font-weight: 500;
+        }
+
+        /* Submit Button */
+        .btn-submit {
+            background: linear-gradient(135deg, #ff0000, #cc0000);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 15px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
+        }
+
+        .btn-submit:hover {
+            opacity: 0.9;
+            box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
+        }
+
+        .btn-submit:active {
+            transform: scale(0.98);
+        }
+
+        /* Responsive */
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+            .header h1 {
+                font-size: 1.5rem;
+            }
+            form {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <i class="fa-solid fa-fire-extinguisher"></i>
+        <h1>SI UMAR 2.0</h1>
+        <p>Digitalisasi Aduan Masyarakat ke Pemadam Kebakaran</p>
+        <h2>Kabupaten Brebes</h2>
+    </div>
+
+    <form id="aduanForm">
+        <div class="form-group">
+            <label for="nama">Nama Pelapor</label>
+            <div class="input-wrapper">
+                <input type="text" id="nama" class="form-control" placeholder="Masukkan nama lengkap Anda" required>
+                <i class="fa-solid fa-user"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="nohp">Nomor HP / WhatsApp</label>
+            <div class="input-wrapper">
+                <input type="tel" id="nohp" class="form-control" placeholder="Contoh: 081234567xxx" required>
+                <i class="fa-solid fa-phone"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="jenisAduan">Jenis Aduan</label>
+            <div class="input-wrapper">
+                <select id="jenisAduan" class="form-control" style="appearance: none;" required>
+                    <option value="" disabled selected>-- Pilih Jenis Kejadian --</option>
+                    <option value="Kebakaran Pemukiman">Kebakaran Pemukiman</option>
+                    <option value="Kebakaran Hutan/Lahan">Kebakaran Hutan/Lahan</option>
+                    <option value="Penyelamatan Hewan (Animal Rescue)">Penyelamatan Hewan (Animal Rescue)</option>
+                    <option value="Evakuasi Sarang Tawon">Evakuasi Sarang Tawon</option>
+                    <option value="Kecelakaan / Penyelamatan Lainnya">Kecelakaan / Penyelamatan Lainnya</option>
+                   <option value="Penanganan Benda Tersangkut">Penanganan Benda Tersangkut</option>
+                </select>
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="alamat">Alamat Lengkap Kejadian</label>
+            <div class="input-wrapper">
+                <textarea id="alamat" class="form-control" placeholder="Nama jalan, RT/RW, nomor rumah, atau patokan lokasi" required></textarea>
+                <i class="fa-solid fa-house-chimney" style="top: 20px; transform: none;"></i>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="detail">Detail Aduan / Kronologi</label>
+            <div class="input-wrapper">
+                <textarea id="detail" class="form-control" placeholder="Ceritakan detail kondisi darurat saat ini..." required></textarea>
+                <i class="fa-solid fa-comment-dots" style="top: 20px; transform: none;"></i>
+            </div>
+        </div>
+
+        <div class="gps-container">
+            <button type="button" class="btn-gps" onclick="ambilLokasi()">
+                <i class="fa-solid fa-location-crosshairs"></i> Ambil Koordinat GPS HP
+            </button>
+            <div class="gps-status" id="gpsStatus">Koordinat belum diambil. Silakan klik tombol di atas.</div>
+            <input type="hidden" id="lat">
+            <input type="hidden" id="lon">
+        </div>
+
+        <button type="submit" class="btn-submit">
+            <i class="fa-brands fa-whatsapp"></i> KIRIM ADUAN SEKARANG
+        </button>
+    </form>
+</div>
+
+<script>
+    // GANTI nomor WhatsApp Admin Damkar di bawah ini (gunakan format kode negara, tanpa '+' atau '0' di depan. Contoh: 628123456789)
+    const WHATSAPP_ADMIN = "6288225343353"; 
+
+    // Fungsi mengambil GPS HP Pelapor
+    function ambilLokasi() {
+        const status = document.getElementById("gpsStatus");
+        status.innerHTML = "<i class='fa-solid fa-spinner fa-spin'></i> Mencari satelit GPS... Silakan izinkan akses lokasi.";
+
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(
+                // Jika Berhasil
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lon = position.coords.longitude;
+                    document.getElementById("lat").value = lat;
+                    document.getElementById("lon").value = lon;
+                    
+                    status.style.color = "#008800";
+                    status.innerHTML = `<i class="fa-solid fa-circle-check"></i> Koordinat Terkunci!<br>Lat: ${lat.toFixed(6)}, Lon: ${lon.toFixed(6)}`;
+                },
+                // Jika Gagal/Ditolak
+                (error) => {
+                    status.style.color = "#cc0000";
+                    switch(error.code) {
+                        case error.PERMISSION_DENIED:
+                            status.innerHTML = "Akses GPS ditolak. Tolong izinkan izin lokasi di HP Anda.";
+                            break;
+                        case error.POSITION_UNAVAILABLE:
+                            status.innerHTML = "Informasi lokasi tidak tersedia.";
+                            break;
+                        case error.TIMEOUT:
+                            status.innerHTML = "Waktu permintaan lokasi habis. Coba lagi.";
+                            break;
+                        default:
+                            status.innerHTML = "Terjadi kesalahan yang tidak diketahui.";
+                    }
+                },
+                // Opsi Akurasi Tinggi
+                { enableHighAccuracy: true, timeout: 10000 }
+            );
+        } else {
+            status.style.color = "#cc0000";
+            status.innerHTML = "Browser/HP Anda tidak mendukung fitur GPS.";
+        }
+    }
+
+    // Fungsi memproses form dan mengirim ke WhatsApp
+    document.getElementById("aduanForm").addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        // Mengambil data isian form
+        const nama = document.getElementById("nama").value;
+        const nohp = document.getElementById("nohp").value;
+        const jenisAduan = document.getElementById("jenisAduan").value;
+        const alamat = document.getElementById("alamat").value;
+        const detail = document.getElementById("detail").value;
+        const lat = document.getElementById("lat").value;
+        const lon = document.getElementById("lon").value;
+
+        // Validasi apakah koordinat GPS sudah diisi
+        if (!lat || !lon) {
+            alert("Harap ambil koordinat GPS Anda terlebih dahulu sebelum mengirim aduan!");
+            return;
+        }
+
+        // Membuat link Google Maps berdasarkan GPS pelapor
+        const mapLink = `https://www.google.com/maps?q=${lat},${lon}`;
+
+        // Format Pesan WhatsApp
+        const pesan = `*🚨 ADUAN DARURAT - SI UMAR 2.0 🚨*\n` +
+                      `==============================\n\n` +
+                      `👤 *Nama Pelapor:* ${nama}\n` +
+                      `📞 *No. HP Pelapor:* ${nohp}\n` +
+                      `⚠️ *Jenis Kejadian:* ${jenisAduan}\n\n` +
+                      `📍 *Alamat Kejadian:* \n${alamat}\n\n` +
+                      `📝 *Detail Kejadian / Kronologi:* \n${detail}\n\n` +
+                      `🌐 *Titik Koordinat (GPS):* ${lat}, ${lon}\n` +
+                      `🗺️ *Link Google Maps:* \n${mapLink}\n\n` +
+                      `==============================\n` +
+                      `*MOHON SEGERA DITINDAKLANJUTI! PENTING!*`;
+
+        // Encode string pesan agar aman dibaca url browser
+        const urlPesan = encodeURIComponent(pesan);
+
+        // Link kirim pesan ke WhatsApp API (bisa dibuka di HP maupun desktop)
+        const waURL = `https://api.whatsapp.com/send?phone=${WHATSAPP_ADMIN}&text=${urlPesan}`;
+
+        // Buka tab baru menuju WhatsApp
+        window.open(waURL, '_blank');
+    });
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
